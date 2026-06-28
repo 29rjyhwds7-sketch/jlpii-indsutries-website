@@ -1,0 +1,40 @@
+backend:
+  name: git-gateway
+  branch: main
+media_folder: "public/images/uploads"
+public_folder: "/images/uploads"
+site_url: "/"
+display_url: "/"
+collections:
+  - name: "site"
+    label: "Website Content"
+    files:
+      - file: "content/site.json"
+        label: "Main Website"
+        name: "main"
+        fields:
+          - {label: "Company", name: "company", widget: "string"}
+          - {label: "Tagline", name: "tagline", widget: "string"}
+          - {label: "Hero Title", name: "heroTitle", widget: "text"}
+          - {label: "Hero Text", name: "heroText", widget: "text"}
+          - {label: "Public Phone", name: "phone", widget: "string"}
+          - {label: "Private Routing Email", name: "emailHiddenDestination", widget: "string", hint: "For your reference only. Do not display publicly."}
+          - {label: "Location", name: "location", widget: "string"}
+          - {label: "Primary CTA", name: "primaryCTA", widget: "string"}
+          - {label: "Secondary CTA", name: "secondaryCTA", widget: "string"}
+          - {label: "About", name: "about", widget: "text"}
+          - label: "Services"
+            name: "services"
+            widget: "list"
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Text", name: "text", widget: "text"}
+          - {label: "Industries", name: "industries", widget: "list", field: {label: "Industry", name: "industry", widget: "string"}}
+          - label: "Projects"
+            name: "projects"
+            widget: "list"
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Text", name: "text", widget: "text"}
+          - {label: "Contact Heading", name: "contactHeading", widget: "string"}
+          - {label: "Contact Text", name: "contactText", widget: "text"}

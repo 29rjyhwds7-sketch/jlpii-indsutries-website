@@ -1,0 +1,30 @@
+{
+  "company": "JLPII Industries, Inc.",
+  "tagline": "Engineering. Manufacturing. AI-Driven Operational Excellence.",
+  "heroTitle": "Industrial engineering solutions for companies that build, scale, and modernize.",
+  "heroText": "JLPII Industries supports manufacturers, energy companies, technology builders, and industrial teams with engineering consulting, mechanical systems, project execution, manufacturing strategy, and AI-enabled operational improvement.",
+  "phone": "469-649-6810",
+  "emailHiddenDestination": "jackson.phillips1@yahoo.com",
+  "location": "Edmond, Oklahoma / Serving clients nationwide",
+  "primaryCTA": "Request a Consultation",
+  "secondaryCTA": "View Industries",
+  "about": "JLPII Industries, Inc. is an engineering and industrial technology company focused on helping organizations move from concept to execution. The company supports mechanical design, manufacturing systems, operational excellence, project management, prototype development, and AI-enabled improvement initiatives.",
+  "services": [
+    {"title":"Engineering Consulting","text":"Mechanical, manufacturing, process, quality, and project engineering support for industrial teams."},
+    {"title":"Manufacturing Strategy","text":"Plant layout, process flow, supplier planning, equipment strategy, cost modeling, and launch readiness."},
+    {"title":"AI Factory Solutions","text":"AI-driven operational excellence tools for visibility, decision support, automation, and continuous improvement."},
+    {"title":"Prototype Development","text":"Scoping, CAD coordination, BOM planning, vendor sourcing, build planning, and first-article execution."},
+    {"title":"Project Management","text":"Schedule, budget, contractors, safety, quality, installation planning, and stakeholder reporting."},
+    {"title":"Industrial Automation","text":"Robotics concepts, controls strategy, line improvement, machine integration, and productivity systems."}
+  ],
+  "industries": [
+    "HVAC Manufacturing", "Aluminum Processing", "Copper Manufacturing", "Semiconductor", "Oil & Gas", "Solar Manufacturing", "Data Centers", "Industrial Automation", "Aerospace", "Food & Beverage", "Pharmaceutical", "General Manufacturing"
+  ],
+  "projects": [
+    {"title":"AI Factory Operational Excellence","text":"A platform concept for streamlining manufacturing performance, downtime visibility, and operational decision-making."},
+    {"title":"Semiconductor Manufacturing Strategy","text":"Domestic analog chip manufacturing concepts, small wafer fab planning, and grant/investor positioning."},
+    {"title":"Industrial Product Development","text":"Prototype planning, BOM creation, supplier strategy, and engineering packages for new industrial products."}
+  ],
+  "contactHeading": "Start a project with JLPII Industries",
+  "contactText": "Use the form below to send a project inquiry. Your message will be routed privately after deployment without displaying the destination email on the public website."
+}
