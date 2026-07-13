@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import './globals.css';
+import './form.css';
 
 export const metadata: Metadata = {
   title: 'JLPII Industries, Inc. | Engineering, Manufacturing & AI Solutions',
